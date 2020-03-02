@@ -7,7 +7,7 @@ In the context of computer security, a shellcode is a small executable payload -
 First, you'll need to either create or obtain an executable binary that can exploit a target vulnerability once compiled to shellcode and sent as a payload.  In many cases, shellcodes are programmed in assembler or C as they will give you low-level access to your operating system and computer hardware, and greater control over what your shellcode will look like.  Once you have a binary, you can use a program like [objdump](https://linux.die.net/man/1/objdump) to extract the shellcode.
 
 **What does the shellcode.py script do?**<br/>
-Shellcode.py solves the problem of the time-consuming process of compiling a source code file, deconstructing the binary into a working shellcode, and testing it in a vulnerable program.  Given a source assembly code file or executable binary, Shellcode.py will compile, deconstruct, and automatically test your shellcode.
+Shellcode.py solves the problem of the time-consuming process of compiling a source code file, deconstructing the binary into a working shellcode, and testing it in a vulnerable program.  Given a source assembly code file or executable binary, shellcode.py will compile, deconstruct, and automatically test your shellcode.
 
 **What are the limitations of the shellcode.py script?**<br/>
 Shellcode.py is intended for use on 32/64-bit Assembler code on x86 Linux Systems with Python 3 and gcc-multilib installed.  Theoretically it may work on OSX, but it has not been tested there whatsoever.  Future updates will include support for Windows and OSX.
